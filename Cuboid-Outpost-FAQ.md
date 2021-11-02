@@ -1,5 +1,3 @@
-# Cuboid Outpost Wiki
-
 There are a few questions and suggestions that keep coming up, so I thought I'd add in a kind of FAQ to answer some of them...
 
 ## FAQ
