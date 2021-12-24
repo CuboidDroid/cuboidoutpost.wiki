@@ -41,3 +41,10 @@ I will update mods every now and then, but it can be a delicate process, and it'
 * Have a look in the [Issues](https://github.com/CuboidDroid/cuboidoutpost/issues) for the pack on this site.
 * Do a few searches to see if you can find whether the enhancement has already been suggested and/or implemented/rejected (this is particularly important to do if you are running on an older version of the pack).
 * If you can't find the enhancement as being suggested already, then create a new issue, and when asked what kind of issue, choose the "Feature Request" template.
+
+### My server keeps starting in a normal world / everyone starts in the same Outpost!
+
+* There is a `README.md` file in the root of the ZIP file for the server pack. *Please read it!*
+* The `README.md` file contains information about what you need to change in your server.properties file, as well as information on how to get the best from the pack when running on a server.
+* If you have already generated a world and have only changed the server.properties after the fact, you will need to delete the world folder and run the server again / restart the server so that it regenerates the world correctly.
+* Here is the [README.md file](https://github.com/CuboidDroid/cuboidoutpost/blob/main/src/server%20files/README.md) in case you want to check it now.
